@@ -1,5 +1,5 @@
 # Rodando
-## Script
+## Utilizando o script
 Um script pra rodar o foi inserido no projeto. Com ele já é criado uma virtualenv e instalado as dependencias do projeto dentro dela. Existem algumas opções que podem ser passadas para mudar seu comportamento.
 
 Para executar torne o arquivo run_script em um executável com o comando `chmod +x run_script.sh` e o execute com:
@@ -31,8 +31,6 @@ essa opção reseta apenas as migrações mantendo o arquivo sqlite e o config.j
 ```
 ./run_script clean
 ```
-
-
 
 
 ## Sem script
