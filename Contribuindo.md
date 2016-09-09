@@ -3,8 +3,9 @@ Para a versão 0.5
 - [ ] Remodelar os modelos e reestrutuar o código seguindo o padrão em docs
 - [ ] Retirar alunos que saíram do oferecimento do db
 - [ ] Elaborar um modelo para o questionário [perguntas e respostas]
-- [ ] Gerar a view com forms
+- [ ] Gerar a view com o questionário
 - [ ] Elaborar as questões de avaliação dos docentes
+- [ ] Pensar em um desgin para as páginas
 - [X] Gerar a view para o professor
 - [X] Mandar email
 - [X] Gerar Tokens e lidar com a página
