@@ -1,3 +1,33 @@
+##To-do's
+Para a versão 0.5
+- [ ] Remodelar os modelos e reestrutuar o código seguindo o padrão em docs
+- [ ] Retirar alunos que saíram do oferecimento do db
+- [ ] Elaborar um modelo para o questionário [perguntas e respostas]
+- [ ] Gerar a view com forms
+- [ ] Elaborar as questões de avaliação dos docentes
+- [X] Gerar a view para o professor
+- [X] Mandar email
+- [X] Gerar Tokens e lidar com a página
+- [X] Refazer o modelo de disciplina usando Classe e Disciplina
+
+Para versão 0.6
+- [ ] Matérias da pós
+- [ ] Criar contas de usuário
+- [ ] Enviar email tanto para acadêmico quanto pessoal cadastrado em conta de usuário
+- [ ] Elaborar um sistema de "crowd-data" em que os usuários podem ajudar com informações que não podem ser mineiradas
+- [ ] Gerar páginas cache
+- [ ] Gerar relatórios sobre avaliações das disciplinas
+- [ ] Gerar relatórios sobre avaliações dos professores
+
+Para versão 0.7 (codenome GDE--)
+- [ ] Possibilidade de email encriptado
+- [X] Modalidade dos alunos
+- [ ] Horário de disciplinas
+- [ ] Pegar ementa de disciplinas, oferecimento (anual/semestral/etc)
+- [ ] Curriculo de cursos
+- [ ] Cárdapio
+
+
 ## PEP8
 O projeto tenta seguir as "normas" [PEP8](http://pep8.org/) utilizando o package pep8. Instale com `pip install pep8` e veja se o arquivo está nas normas usando `pep8 nome_do_arquivo.py`
 Não use o autopep8 no projeto
