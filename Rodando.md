@@ -42,7 +42,6 @@ essa opção reseta apenas as migrações mantendo o arquivo sqlite e o config.j
 ```
 pip3 install virtualenv
 ```
-
 #### Executando
 ```
 virtualenv env
@@ -56,6 +55,20 @@ as dependências do projeto devem ser colocadas no diretório raiz do projeto no
 para instalá-las rode:
 ```
 pip3 install -r dependencies.txt
+```
+
+### config.json
+Algumas configurações são ocultadas do código e ficam no arquivo config.json no diretório raiz do repositorio.
+Ele deve seguir o seguinte padrão:
+```
+{
+    "SECRET_KEY": "uma_senha_muito_secreta",
+    "EMAIL_HOST": "smtp.gmail.com",
+    "EMAIL_PORT": "587",
+    "EMAIL_USE_TLS": "True",
+    "EMAIL_HOST_USER": "seuemail@gmail.com",
+    "EMAIL_HOST_PASSWORD": "suasenha"
+}
 ```
 
 ### Executar django
