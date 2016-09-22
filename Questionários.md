@@ -6,5 +6,5 @@ Cada questionário aponta para um conjunto de Questões [Question] e cada matér
 
 
 ## Importando os questionários/questões/escolhas
-Existe um pequeno bd para testes em docs/questions.
+Os questionários/questoes/escolhas utilizadas na versão rodando ficarão em docs/questions
 Para importar é necessário ir na página como admin e importar utilizando a interface *bonitinha*
