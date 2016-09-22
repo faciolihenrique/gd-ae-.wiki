@@ -1,7 +1,8 @@
 Um ponto importante do projeto são os questionarios [Questionnaire]
 
 Os questionários é o meio de se organizar as perguntas feitas em cada uma das matérias.
-Cada questionário aponta para um conjunto de Questões [Question] e cada matérias [Subject] possui um questionário relacionado a ela. **POR PADRÃO TODAS AS MATÉRIAS TEM O QUESTIONÁRIO COM ID 1 COMO SEU**
+Cada questionário aponta para um conjunto de Questões [Question] e cada matérias [Subject] possui um questionário relacionado a ela.
+**POR PADRÃO TODAS AS MATÉRIAS TEM O QUESTIONÁRIO COM ID 1 COMO SEU**
 
 
 ## Importando os questionários/questões/escolhas
