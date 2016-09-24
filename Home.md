@@ -6,4 +6,4 @@ O GD[AE] é um sistema feito por alunos para ajudar alunos a decidirem quais ofe
 
 O projeto utiliza-se do [framework Django](https://www.djangoproject.com/).
  
-Todos são mais do que bem vindos a contribuir com o projeto!
+Todos são mais do que bem vindos a [contribuir](https://github.com/henriquefacioli/gd-ae-/wiki/Contribuindo) com o projeto!
