@@ -1,32 +1,36 @@
 ##To-do's
 Para a versão 0.5
-- [ ] Remodelar os modelos e reestrutuar o código seguindo o padrão em docs
-- [ ] Retirar alunos que saíram do oferecimento do db
-- [ ] Elaborar um modelo para o questionário [perguntas e respostas]
-- [ ] Gerar a view com o questionário
-- [ ] Elaborar as questões de avaliação dos docentes
-- [ ] Pensar em um desgin para as páginas
+- [X] Remodelar os modelos e reestrutuar o código seguindo o padrão em docs
+- [X] Retirar alunos que saíram do oferecimento do db
+- [X] Elaborar um modelo para o questionário [perguntas e respostas]
+- [X] Gerar a view com o questionário
+- [ ] Elaborar as questões de avaliação
+- [ ] Pensar em um design para as páginas
 - [X] Gerar a view para o professor
 - [X] Mandar email
 - [X] Gerar Tokens e lidar com a página
 - [X] Refazer o modelo de disciplina usando Classe e Disciplina
+- [X] Exportar/Importar modelos [estamos utilizando django-import-export]
 
 Para versão 0.6
+- [ ] Gerar relatórios sobre avaliações das disciplinas
+- [ ] Gerar relatórios sobre avaliações dos professores
+- [ ] Gerar página para moderação
+- [ ] Poder parsear a dac facilmente utilizando a interface de moderação (pergar disciplinas da pós | semestre e ano desejado | etc )
 - [ ] Matérias da pós
 - [ ] Criar contas de usuário
 - [ ] Enviar email tanto para acadêmico quanto pessoal cadastrado em conta de usuário
 - [ ] Elaborar um sistema de "crowd-data" em que os usuários podem ajudar com informações que não podem ser mineiradas
 - [ ] Gerar páginas cache
-- [ ] Gerar relatórios sobre avaliações das disciplinas
-- [ ] Gerar relatórios sobre avaliações dos professores
 
 Para versão 0.7 (codenome GDE--)
-- [ ] Possibilidade de email encriptado
+- [ ] Possibilidade de email encriptado PGP
 - [X] Modalidade dos alunos
 - [ ] Horário de disciplinas
+- [ ] Salas de disciplinas
 - [ ] Pegar ementa de disciplinas, oferecimento (anual/semestral/etc)
 - [ ] Curriculo de cursos
-- [ ] Cárdapio
+- [ ] Cárdapio :)
 
 
 ## PEP8
