@@ -17,6 +17,7 @@ O Modelo que armazena informações sobre um disciplina da faculdade
 | type  	    | String       | Graducação: **U** Pós: **G**    |
 | descryption   | String       | Ementa da matéria               |
 | requeriments  | Subject      | Disciplinas necessárias para se cursar |
+| questionnaire |Questionnaire | Questionário dessa disciplina (padrão Questionnaire com ID 1) |
 
 
 ## **Offering** [Oferecimento]
@@ -98,7 +99,8 @@ Modelo que armazena uma resposta de uma questão com as perguntas
 ### Atributos
 |nome atributo| tipo          | descrição                           |
 | ----------- | ------------- | ----------------------------------- |
-|             |               |                                     |
+|    text     |    String     |         Texto de uma resposta       |
+|    choice   |    Choice     |         Escolha de uma questao [O]  |
 
 
 ## **Questionnaire**
@@ -109,7 +111,8 @@ Modelo que armazena um questionário com as perguntas
 ### Atributos
 |nome atributo| tipo          | descrição                           |
 | ----------- | ------------- | ----------------------------------- |
-|             |               |                                     |
+|  name       |   String      |    Nome do questionário             |
+|  questions  | Question[1;n] \(questionnaire, question\)     |    Questões que estão no questionário  |
 
 
 ## **Question**
@@ -120,7 +123,23 @@ Modelo que armazena uma pergunta
 ### Atributos
 |nome atributo| tipo          | descrição                           |
 | ----------- | ------------- | ----------------------------------- |
-|             |               |                                     |
+|   text      |    String     | Texto de uma questão                |
+|   helper    |    String     | Texto auxiliar de uma questão       |
+|   ref       |  REFERENCES   | A quem essa questão referencia      |
+|   typ       |    Q_TYPES    | O tipo de uma questão               |
+|   choices   |    Choice     | Texto auxiliar de uma questão       |
+|   min_v     |    Int        | Valor minimo para uma questao N     |
+|   max_v     |    Int        | Valor maximo para uma questao N     |
+
+ - QUESTION_TYPES:
+   - Texto [T]
+   - Opção [O]
+   - Numero[N]
+
+ - REFERENCE:
+   - Professor    [T]
+   - Oferecimento [O]
+   - Disciplina   [S]
 
 
 ## **Choice**
@@ -131,4 +150,4 @@ Modelo que armazena uma opção de resposta para uma pergunta
 ### Atributos
 |nome atributo| tipo          | descrição                           |
 | ----------- | ------------- | ----------------------------------- |
-|             |               |                                     |
+|     text    |      String   |      Texto de uma multipla escolha  |
