@@ -32,6 +32,11 @@ essa opção reseta apenas as migrações mantendo o arquivo sqlite e o config.j
 ./run_script clean
 ```
 
+#### unicamp
+essa opção reseta o banco de dados para a versão localizada em docs/dev.json [por padrão são as matérias do IC e FEEC]
+```
+./run_script unicamp
+```
 
 ## Sem script
 ### Virtualenv
