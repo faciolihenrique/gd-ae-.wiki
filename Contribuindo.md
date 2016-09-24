@@ -28,10 +28,15 @@ Para versão 0.7 (codenome GDE--)
 - [X] Modalidade dos alunos
 - [ ] Horário de disciplinas
 - [ ] Salas de disciplinas
-- [ ] Pegar ementa de disciplinas, oferecimento (anual/semestral/etc)
+- [X] Pegar ementa de disciplinas
+- [ ] Oferecimento (anual/semestral/etc)
 - [ ] Curriculo de cursos
 - [ ] Cárdapio :)
 
+
+## Pequeno disclaimer [Henrique]
+Essa é a primeira vez que utilizo python E faço algo para web portanto é bastante provável que existam muitas péssimas escolhas de design e problemas relacionados a clareza do código.
+Tentarei utilizar o pep8 mas não tenho nem prática tao pouco paciência (por enquanto) para o estudar mais a fundo. Fique a vontade para corrigir todos os problemas que você conseguir encontrar me relação a isso.
 
 ## PEP8
 O projeto tenta seguir as "normas" [PEP8](http://pep8.org/) utilizando o package pep8. Instale com `pip install pep8` e veja se o arquivo está nas normas usando `pep8 nome_do_arquivo.py`
